@@ -286,7 +286,7 @@ export default function PricingPage() {
           </details>
           <details>
             <summary>Can we try a single class before subscribing?</summary>
-            <p>Yes. A one&#x2011;off class is &pound;280 all&#x2011;in, anywhere in London zones 1&ndash;3. Credit it against your first three months if you subscribe within 30 days.</p>
+            <p>Yes. Credit it against your first three months if you subscribe within 30 days.</p>
           </details>
         </div>
       </section>
